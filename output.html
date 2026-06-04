@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin: 30px;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    font-size: 11px;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 22px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+/* SECTION */
+.section {
+    margin-top: 20px;
+}
+
+/* TABLE */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 6px;
+    text-align: left;
+}
+
+.table td {
+    border: 1px solid #ddd;
+    padding: 6px;
+}
+
+/* BLOCKS */
+.block {
+    margin-top: 10px;
+}
+
+.label {
+    font-weight: bold;
+}
+
+/* PAGE BREAK */
+.page-break {
+    page-break-after: always;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div>Comparative Land Valuation Report</div>
+    <div>Parcel: 08004800</div>
+</div>
+
+<div class="title">Land Valuation Report</div>
+
+<!-- SUBJECT LAND -->
+<div class="section">
+    <h3>Subject Land Details</h3>
+
+    <table class="table">
+        <tr><th>Field</th><th>Value</th></tr>
+        <tr><td>Parcel Number</td><td>08004800</td></tr>
+        <tr><td>Address</td><td>Block 709 Tubli</td></tr>
+        <tr><td>Zoning</td><td>Service Area</td></tr>
+        <tr><td>Land Area</td><td>20293</td></tr>
+        <tr><td>Corners</td><td>4</td></tr>
+        <tr><td>Open Sides</td><td>5</td></tr>
+    </table>
+
+    <div class="block"><span class="label">INDICATIVE VALUE:</span> Unavailable</div>
+    <div class="block"><span class="label">RATE (PER SFT):</span> Unavailable</div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- COMPARABLE TABLE -->
+<div class="section">
+    <h3>Comparable Transactions</h3>
+
+    <table class="table">
+        <tr>
+            <th>#</th>
+            <th>Date</th>
+            <th>Address</th>
+            <th>Value</th>
+            <th>Rate</th>
+        </tr>
+
+        
+    <tr>
+        <td>1</td>
+        <td>2025-06-29</td>
+        <td>Block 460, Karana</td>
+        <td>140369</td>
+        <td>1.1</td>
+    </tr>
+    
+    <tr>
+        <td>2</td>
+        <td>2024-11-17</td>
+        <td>Block 744, Al Ramli</td>
+        <td>800000</td>
+        <td>9.9</td>
+    </tr>
+    
+    <tr>
+        <td>3</td>
+        <td>2024-08-13</td>
+        <td>Block 233, Al Dair</td>
+        <td>100000</td>
+        <td>1.3</td>
+    </tr>
+    
+
+    </table>
+</div>
+
+<div class="page-break"></div>
+
+<!-- DETAILED COMPARABLES -->
+
+    <div class="section">
+        <h3>Comparable Land Details</h3>
+
+        <table class="table">
+            <tr><th>Field</th><th>Value</th></tr>
+            <tr><td>Parcel</td><td>04061929</td></tr>
+            <tr><td>Address</td><td>Block 460, Karana</td></tr>
+            <tr><td>Area</td><td>11596</td></tr>
+            <tr><td>Value</td><td>140369</td></tr>
+            <tr><td>Rate</td><td>1.1</td></tr>
+            <tr><td>Date</td><td>2025-06-29</td></tr>
+        </table>
+    </div>
+
+    <div class="page-break"></div>
+    
+    <div class="section">
+        <h3>Comparable Land Details</h3>
+
+        <table class="table">
+            <tr><th>Field</th><th>Value</th></tr>
+            <tr><td>Parcel</td><td>07034285</td></tr>
+            <tr><td>Address</td><td>Block 744, Al Ramli</td></tr>
+            <tr><td>Area</td><td>7531</td></tr>
+            <tr><td>Value</td><td>800000</td></tr>
+            <tr><td>Rate</td><td>9.9</td></tr>
+            <tr><td>Date</td><td>2024-11-17</td></tr>
+        </table>
+    </div>
+
+    <div class="page-break"></div>
+    
+    <div class="section">
+        <h3>Comparable Land Details</h3>
+
+        <table class="table">
+            <tr><th>Field</th><th>Value</th></tr>
+            <tr><td>Parcel</td><td>02018623</td></tr>
+            <tr><td>Address</td><td>Block 233, Al Dair</td></tr>
+            <tr><td>Area</td><td>7252</td></tr>
+            <tr><td>Value</td><td>100000</td></tr>
+            <tr><td>Rate</td><td>1.3</td></tr>
+            <tr><td>Date</td><td>2024-08-13</td></tr>
+        </table>
+    </div>
+
+    <div class="page-break"></div>
+    
+
+</body>
+</html>

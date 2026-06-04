@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin: 30px;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    font-size: 11px;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 22px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+/* SECTION */
+.section {
+    margin-top: 20px;
+}
+
+/* TABLE */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 6px;
+    text-align: left;
+}
+
+.table td {
+    border: 1px solid #ddd;
+    padding: 6px;
+}
+
+/* BLOCKS */
+.block {
+    margin-top: 10px;
+}
+
+.label {
+    font-weight: bold;
+}
+
+/* PAGE BREAK */
+.page-break {
+    page-break-after: always;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div>Comparative Land Valuation Report</div>
+    <div>Parcel: {{parcel_number}}</div>
+</div>
+
+<div class="title">Land Valuation Report</div>
+
+<!-- SUBJECT LAND -->
+<div class="section">
+    <h3>Subject Land Details</h3>
+
+    <table class="table">
+        <tr><th>Field</th><th>Value</th></tr>
+        <tr><td>Parcel Number</td><td>{{parcel_number}}</td></tr>
+        <tr><td>Address</td><td>{{address}}</td></tr>
+        <tr><td>Zoning</td><td>{{zoning}}</td></tr>
+        <tr><td>Land Area</td><td>{{land_area}}</td></tr>
+        <tr><td>Corners</td><td>{{corners}}</td></tr>
+        <tr><td>Open Sides</td><td>{{open_sides}}</td></tr>
+    </table>
+
+    <div class="block"><span class="label">INDICATIVE VALUE:</span> {{indicative_value}}</div>
+    <div class="block"><span class="label">RATE (PER SFT):</span> {{rate}}</div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- COMPARABLE TABLE -->
+<div class="section">
+    <h3>Comparable Transactions</h3>
+
+    <table class="table">
+        <tr>
+            <th>#</th>
+            <th>Date</th>
+            <th>Address</th>
+            <th>Value</th>
+            <th>Rate</th>
+        </tr>
+
+        {{comparables_rows}}
+
+    </table>
+</div>
+
+<div class="page-break"></div>
+
+<!-- DETAILED COMPARABLES -->
+{{detailed_blocks}}
+
+</body>
+</html>

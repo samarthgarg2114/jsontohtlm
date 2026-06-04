@@ -1,0 +1,81 @@
+{
+  "report": {
+    "type": "Comparative Land Valuation Report",
+    "parcel_number": "08004800",
+    "date": "March 2026"
+  },
+  "subject_land": {
+    "parcel_number": "08004800",
+    "address": "Block 709 Tubli",
+    "zoning": "Service Area",
+    "land_area_sqm": 20293,
+    "corners": 4,
+    "open_sides": 5,
+    "distance_from_highway": null,
+    "indicative_value": null,
+    "rate_per_sft": null,
+    "valuation_date": null,
+    "google_map": "https://www.google.com/maps?q=26.18061719,50.55121353"
+  },
+  "comparables_summary": [
+    {
+      "id": 1,
+      "date": "2025-06-29",
+      "address": "Block 460, Karana",
+      "value_bhd": 140369,
+      "rate_per_sft": 1.1,
+      "zoning": "Service Area"
+    },
+    {
+      "id": 2,
+      "date": "2024-11-17",
+      "address": "Block 744, Al Ramli",
+      "value_bhd": 800000,
+      "rate_per_sft": 9.9,
+      "zoning": "Service Area"
+    },
+    {
+      "id": 3,
+      "date": "2024-08-13",
+      "address": "Block 233, Al Dair",
+      "value_bhd": 100000,
+      "rate_per_sft": 1.3,
+      "zoning": "Service Area"
+    }
+  ],
+  "comparables_detailed": [
+    {
+      "id": 1,
+      "parcel_number": "04061929",
+      "address": "Block 460, Karana",
+      "land_area_sqm": 11596,
+      "corners": 0,
+      "open_sides": 3,
+      "value_bhd": 140369,
+      "rate_per_sft": 1.1,
+      "valuation_date": "2025-06-29"
+    },
+    {
+      "id": 2,
+      "parcel_number": "07034285",
+      "address": "Block 744, Al Ramli",
+      "land_area_sqm": 7531,
+      "corners": 0,
+      "open_sides": 1,
+      "value_bhd": 800000,
+      "rate_per_sft": 9.9,
+      "valuation_date": "2024-11-17"
+    },
+    {
+      "id": 3,
+      "parcel_number": "02018623",
+      "address": "Block 233, Al Dair",
+      "land_area_sqm": 7252,
+      "corners": 0,
+      "open_sides": 1,
+      "value_bhd": 100000,
+      "rate_per_sft": 1.3,
+      "valuation_date": "2024-08-13"
+    }
+  ]
+}
